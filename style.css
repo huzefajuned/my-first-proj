@@ -1,0 +1,18 @@
+*{
+    padding:  0;
+    margin: 0   ;
+    box-sizing: border-box;
+}
+.main{
+    background-color: rgb(232, 222, 222);
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+color: blue;
+background-color: #d9cfd0;
+}
